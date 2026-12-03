@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pydantic-settings
-  version: "2.16.3"
+  version: "2.16.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pydantic_settings-${{ version }}.tar.gz
-  sha256: 10e36f616623ebb586c05ca3d3cd22927146869db413d4f14c20c514442a1337
+  sha256: 673acf91cd87e608bdebb9fe45796ba643714357299f9484642d5601b145b508
 
 build:
   number: 0
